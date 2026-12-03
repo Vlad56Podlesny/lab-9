@@ -1,4 +1,4 @@
-footer.footer#contact
+footer#contact.footer
   .container
     .footer__main
       .footer__links
@@ -10,13 +10,19 @@ footer.footer#contact
       .newsletter
         h2 Newsletter
         p Fresh case studies and design notes, once a month.
-        form(action='#contact' method='get')
+        form(action='#contact', method='get')
           label.visually-hidden(for='email') Your email address
           .newsletter__entry
-            input#email(type='email' name='email' placeholder='Your email address' required aria-describedby='email-hint')
+            input#email(
+              type='email',
+              name='email',
+              placeholder='Your email address',
+              required,
+              aria-describedby='email-hint'
+            )
             button.btn.btn--primary(type='submit') Subscribe
           label.newsletter__consent
-            input(type='checkbox' required)
+            input(type='checkbox', required)
             | I agree to the privacy policy
           span#email-hint.newsletter__hint Enter a valid email and accept the privacy policy.
         p.newsletter__note Demo only — no email is sent.
@@ -24,4 +30,4 @@ footer.footer#contact
       small © 2026 Keepsake. All rights reserved.
       .socials
         each social in socialLinks
-          a(href='#contact' aria-label=social.label)= social.text
+          a(href='#contact', aria-label=social.label)= social.text

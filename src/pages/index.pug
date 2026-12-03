@@ -1,8 +1,8 @@
 extends ../layouts/main.pug
 
-append meta
-  meta(name='description' content='Keepsake — independent branding and digital design studio')
-  meta(property='og:title' content='Keepsake Creative Studio')
+block append meta
+  meta(name='description', content='Keepsake — independent branding and digital design studio')
+  meta(property='og:title', content='Keepsake Creative Studio')
 
 block title
   title Keepsake — Digital & Branding Agency
@@ -18,4 +18,4 @@ block content
     include ../components/sections/clients.pug
     include ../components/sections/journal.pug
   include ../components/footer.pug
-  a.back-to-top(href='#top' aria-label='Back to top') ↑
+  a.back-to-top(href='#top', aria-label='Back to top') ↑
