@@ -7,7 +7,7 @@ const isGitHubPages = process.env.GITHUB_ACTIONS === 'true';
 
 
 export default {
-  base: isGitHubPages ? '/lab-9/' : '/',
+  base: '/lab-9/',
   plugins: [
     vituum({
       imports: {
