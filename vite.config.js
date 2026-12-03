@@ -7,7 +7,7 @@ const isGitHubPages = process.env.GITHUB_ACTIONS === 'true';
 
 
 export default {
-  base: isGitHubPages ? '/landing-keepsake-vite/' : '/',
+  base: isGitHubPages ? '/lab-9/' : '/',
   plugins: [
     vituum({
       imports: {
