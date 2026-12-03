@@ -2,8 +2,8 @@ import { defineConfig } from 'vite';
 import vituum from 'vituum';
 import pug from '@vituum/vite-plugin-pug';
 
-export default defineConfig({
-  base: './',
+export default defineConfig(({ command, isPreview }) => ({
+  base: command === 'serve' && !isPreview ? '/' : '/lab-9/',
 
   plugins: [
     vituum({
@@ -20,4 +20,4 @@ export default defineConfig({
   server: {
     open: true,
   },
-});
+}));
