@@ -1,31 +1,23 @@
+import { defineConfig } from 'vite';
 import vituum from 'vituum';
 import pug from '@vituum/vite-plugin-pug';
-import path from 'path';
 
+export default defineConfig({
+  base: './',
 
-const isGitHubPages = process.env.GITHUB_ACTIONS === 'true';
-
-
-export default {
-  base: '/lab-9/',
   plugins: [
     vituum({
-      imports: {
-        filenamePattern: {
-          '+.css': [],
-          '+.scss': [],
-        },
+      pages: {
+        dir: 'src/pages',
       },
     }),
-    pug({ root: './src' }),
+
+    pug({
+      root: 'src',
+    }),
   ],
-  resolve: {
-    alias: {
-      '@': path.resolve(import.meta.dirname, 'src'),
-      '@assets': path.resolve(import.meta.dirname, 'src/assets'),
-    },
+
+  server: {
+    open: true,
   },
-  build: {
-    assetsInlineLimit: 0,
-  },
-};
+});
