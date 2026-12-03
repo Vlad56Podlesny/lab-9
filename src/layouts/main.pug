@@ -4,8 +4,10 @@ html(lang='en')
     block meta
       meta(charset='UTF-8')
       meta(name='viewport', content='width=device-width, initial-scale=1')
+
     block title
       title Keepsake — Creative Studio
+
     block styles
       link(rel='preconnect', href='https://fonts.googleapis.com')
       link(rel='preconnect', href='https://fonts.gstatic.com', crossorigin)
@@ -14,9 +16,11 @@ html(lang='en')
         rel='stylesheet'
       )
       link(rel='stylesheet', href='/src/styles/main.scss')
-    body#top
+
+  body#top
     - var imageRoot = './images';
     include ../data/content.pug
     include ../mixins/ui.pug
+
     block content
     block scripts
